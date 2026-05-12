@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "598524425846",
+    "project_id": "nano-1f3b6",
+    "storage_bucket": "nano-1f3b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:598524425846:android:c610483124dcbc5ae35157",
+        "android_client_info": {
+          "package_name": "com.example.auto_trading_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAflMr2wsmAIyXANGWad_fQsr_Gw_r5N_w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

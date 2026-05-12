@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "apis": [
+    {
+      "identifier": "@api/testalpacadocs",
+      "source": "@testalpacadocs/v1.4#on78wmnopeoov",
+      "integrity": "sha512-RgI4ricmZIvyU+os+aL0SJYUCnAsOAPMdxbUA57ee4FRnydduWVPv97leL7fFC8pW1zetkbfiVIhqMhfGPW0cg==",
+      "installerVersion": "6.1.3"
+    }
+  ]
+}

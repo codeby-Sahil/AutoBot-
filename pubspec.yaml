@@ -1,0 +1,31 @@
+name: auto_trading_app
+description: Crypto Auto Trading App with Bloc State Management
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  cloud_firestore: ^6.2.0
+  dio: ^5.9.2
+  equatable: ^2.0.5
+  firebase: ^9.0.3
+  firebase_core: ^4.6.0
+  fl_chart: ^0.65.0
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.3
+  intl: ^0.18.1
+  firebase_messaging: 16.1.3
+  flutter_local_notifications: ^17.0.0
+
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
